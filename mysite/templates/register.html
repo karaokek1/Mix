@@ -1,0 +1,18 @@
+<h2>Реєстрація</h2>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Зареєструватися</button>
+</form>
+
+{% if data %}
+    <h3>Ваші дані:</h3>
+    <p>Ім'я: {{ data.first_name }}</p>
+    <p>Прізвище: {{ data.last_name }}</p>
+    <p>Вік: {{ data.age }}</p>
+    <p>Email: {{ data.email }}</p>
+    <p>Стать: {{ data.gender }}</p>
+    <p>Адреса: {{ data.address }}</p>
+    <p>Підписка: {{ data.subscribe }}</p>
+{% endif %}

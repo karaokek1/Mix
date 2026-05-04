@@ -1,0 +1,9 @@
+<h2>День програміста</h2>
+
+<form method="post">
+    {% csrf_token %}
+    <input type="number" name="year" placeholder="Введіть рік">
+    <button type="submit">Обчислити</button>
+</form>
+
+<p>{{ result }}</p>
